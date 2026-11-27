@@ -1,0 +1,21 @@
+{
+  "app": {
+    "version": "0.06",
+    "message": "",
+    "url": "https://yui2024.booth.pm/items/8263608"
+  },
+  "models": {
+    "ノルティカ": {
+      "name": "ノルティカ",
+      "version": "0.2",
+      "message": "",
+      "url": "https://yui2024.booth.pm/items/9003554"
+    },
+    "波音リツ": {
+      "name": "波音リツ",
+      "version": "0.2",
+      "message": "",
+      "url": "https://yui2024.booth.pm/items/8436200"
+    }
+  }
+}
